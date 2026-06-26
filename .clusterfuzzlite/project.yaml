@@ -1,0 +1,10 @@
+language: c++
+fuzzing_engines:
+  - libfuzzer
+sanitizers:
+  - address
+  - undefined
+fuzz_targets:
+  - archive_fuzzer
+  - codec_fuzzer
+  - rules_fuzzer
